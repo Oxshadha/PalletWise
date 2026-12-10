@@ -1,0 +1,297 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1956" height="1500" viewBox="0 0 1956 1500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.n{font:bold 13px Helvetica,Arial,sans-serif}.s{font:italic 10.5px Helvetica,Arial,sans-serif;fill:#555}.a{font:11px Menlo,Consolas,monospace;fill:#1a1a1a}.k{font:bold 10px Menlo,Consolas,monospace;fill:#8a1c1c}.m{font:bold 11px Helvetica,Arial,sans-serif;fill:#0d47a1}.r{font:italic 11px Helvetica,Arial,sans-serif;fill:#4a148c}.t{font:bold 22px Helvetica,Arial,sans-serif;fill:#111}.st{font:13px Helvetica,Arial,sans-serif;fill:#444}.nt{font:11.5px Helvetica,Arial,sans-serif;fill:#222}.nb{font:bold 12px Helvetica,Arial,sans-serif;fill:#111}</style>
+<text class="t" x="24" y="38">PalletWise ERD 3 of 3: Identity, governance, copilot and AI usage (schema pw)</text>
+<text class="st" x="24" y="60">BFF sessions, agent registry and budgets, hash-chained audit, copilot conversations and runs, model usage and caches</text>
+<polyline points="264,504 360,504 360,612 528,612" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="517,606.5 528,612 517,617.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="270" y="500" text-anchor="start">0..*</text>
+<text class="m" x="522" y="605" text-anchor="end">1</text>
+<polyline points="252,192 384,192 384,576 528,576" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="517,570.5 528,576 517,581.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="258" y="188" text-anchor="start">0..*</text>
+<text class="m" x="522" y="569" text-anchor="end">1</text>
+<polyline points="564,348 564,552" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="569.5,541 564,552 558.5,541" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="569" y="362" text-anchor="start">1..*</text>
+<text class="m" x="572" y="547" text-anchor="start">1</text>
+<polyline points="864,228 864,552" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="869.5,541 864,552 858.5,541" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="869" y="242" text-anchor="start">0..*</text>
+<text class="m" x="872" y="547" text-anchor="start">1</text>
+<polyline points="288,648 528,648" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="517,642.5 528,648 517,653.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="294" y="644" text-anchor="start">0..*</text>
+<text class="m" x="522" y="641" text-anchor="end">1</text>
+<polyline points="1152,204 1152,516 984,516 984,552" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="989.5,541 984,552 978.5,541" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1157" y="218" text-anchor="start">0..1</text>
+<text class="m" x="992" y="547" text-anchor="start">1</text>
+<polyline points="1092,900 1092,660 1008,660" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1019,665.5 1008,660 1019,654.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1097" y="895" text-anchor="start">0..*</text>
+<text class="m" x="1014" y="653" text-anchor="start">1</text>
+<polyline points="1068,996 936,996 936,1032" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="941.5,1021 936,1032 930.5,1021" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1062" y="992" text-anchor="end">0..*</text>
+<text class="m" x="944" y="1027" text-anchor="start">1</text>
+<polyline points="1440,984 1296,984" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1307,989.5 1296,984 1307,978.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1434" y="980" text-anchor="end">0..*</text>
+<text class="m" x="1302" y="977" text-anchor="start">1</text>
+<polyline points="1296,1260 1464,1260 1464,1224" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1458.5,1235 1464,1224 1469.5,1235" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1302" y="1256" text-anchor="start">0..1</text>
+<text class="m" x="1472" y="1238" text-anchor="start">1</text>
+<polyline points="1392,600 1008,600" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1019,605.5 1008,600 1019,594.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1386" y="596" text-anchor="end">0..*</text>
+<text class="m" x="1014" y="593" text-anchor="start">1</text>
+<polyline points="564,900 564,684" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="558.5,695 564,684 569.5,695" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="569" y="895" text-anchor="start">0..*</text>
+<text class="m" x="572" y="698" text-anchor="start">1</text>
+<polyline points="672,1056 780,1056" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="769,1050.5 780,1056 769,1061.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="678" y="1052" text-anchor="start">0..*</text>
+<text class="m" x="774" y="1049" text-anchor="end">1</text>
+<rect x="528" y="552" width="480" height="132" fill="#ffffff" stroke="#263238" stroke-width="1.3" stroke-dasharray="5,3"/>
+<rect x="528" y="552" width="480" height="38" fill="#FAFAFA" stroke="#263238" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text class="s" x="768" y="567" text-anchor="middle">«table»</text>
+<text class="n" x="768" y="583" text-anchor="middle">tenant</text>
+<text class="a" x="536" y="604">id : uuid</text>
+<text class="k" x="1000" y="604" text-anchor="end">{PK}</text>
+<text class="a" x="536" y="620">code : text</text>
+<text class="k" x="1000" y="620" text-anchor="end">{U}</text>
+<text class="a" x="536" y="636">name : text</text>
+<text class="a" x="536" y="652">currency : char(3)</text>
+<text class="a" x="536" y="668">(full definition in ERD 1)</text>
+<rect x="780" y="1032" width="180" height="108" fill="#ffffff" stroke="#263238" stroke-width="1.3" stroke-dasharray="5,3"/>
+<rect x="780" y="1032" width="180" height="38" fill="#FAFAFA" stroke="#263238" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text class="s" x="870" y="1047" text-anchor="middle">«table»</text>
+<text class="n" x="870" y="1063" text-anchor="middle">site</text>
+<text class="a" x="788" y="1084">id : uuid</text>
+<text class="k" x="952" y="1084" text-anchor="end">{PK}</text>
+<text class="a" x="788" y="1100">tenant_id : uuid</text>
+<text class="k" x="952" y="1100" text-anchor="end">{FK}</text>
+<text class="a" x="788" y="1116">(ERD 1)</text>
+<rect x="1680" y="96" width="252" height="168" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1680" y="96" width="252" height="38" fill="#E0F7FA" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1806" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="1806" y="127" text-anchor="middle">web_login</text>
+<text class="a" x="1688" y="148">state_hash : bytea(32)</text>
+<text class="k" x="1924" y="148" text-anchor="end">{PK}</text>
+<text class="a" x="1688" y="164">nonce : text</text>
+<text class="a" x="1688" y="180">code_verifier : text</text>
+<text class="a" x="1688" y="196">return_to : text</text>
+<text class="a" x="1688" y="212">created_at : timestamptz</text>
+<text class="a" x="1688" y="228">expires_at : timestamptz</text>
+<text class="a" x="1688" y="244">used_at : timestamptz [0..1]</text>
+<rect x="24" y="300" width="240" height="228" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="24" y="300" width="240" height="38" fill="#E0F7FA" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="144" y="315" text-anchor="middle">«table»</text>
+<text class="n" x="144" y="331" text-anchor="middle">web_session</text>
+<text class="a" x="32" y="352">id_hash : bytea(32)</text>
+<text class="k" x="256" y="352" text-anchor="end">{PK}</text>
+<text class="a" x="32" y="368">tenant_id : uuid</text>
+<text class="k" x="256" y="368" text-anchor="end">{FK}</text>
+<text class="a" x="32" y="384">subject : text</text>
+<text class="a" x="32" y="400">role : text</text>
+<text class="a" x="32" y="416">site_ids : uuid[]</text>
+<text class="a" x="32" y="432">display_name : text</text>
+<text class="a" x="32" y="448">refresh_token : bytea</text>
+<text class="a" x="32" y="464">key_id : text</text>
+<text class="a" x="32" y="480">created_at, last_seen_at</text>
+<text class="a" x="32" y="496">refreshed_at : timestamptz</text>
+<text class="a" x="32" y="512">expires_at : timestamptz</text>
+<rect x="24" y="96" width="228" height="120" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="24" y="96" width="228" height="38" fill="#E0F7FA" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="138" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="138" y="127" text-anchor="middle">user_directory</text>
+<text class="a" x="32" y="148">tenant_id : uuid</text>
+<text class="k" x="244" y="148" text-anchor="end">{PK, FK}</text>
+<text class="a" x="32" y="164">subject : text</text>
+<text class="k" x="244" y="164" text-anchor="end">{PK}</text>
+<text class="a" x="32" y="180">display_name : text</text>
+<text class="a" x="32" y="196">updated_at : timestamptz</text>
+<rect x="420" y="96" width="276" height="252" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="420" y="96" width="276" height="38" fill="#EDE7F6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="558" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="558" y="127" text-anchor="middle">agent</text>
+<text class="a" x="428" y="148">tenant_id : uuid</text>
+<text class="k" x="688" y="148" text-anchor="end">{PK, FK}</text>
+<text class="a" x="428" y="164">id : text</text>
+<text class="k" x="688" y="164" text-anchor="end">{PK}</text>
+<text class="a" x="428" y="180">version : text</text>
+<text class="a" x="428" y="196">status : text {ACTIVE|SUSPENDED}</text>
+<text class="a" x="428" y="212">allowed_scopes : text[]</text>
+<text class="a" x="428" y="228">primary_model : text</text>
+<text class="a" x="428" y="244">fallback_model : text [0..1]</text>
+<text class="a" x="428" y="260">prompt_version : text</text>
+<text class="a" x="428" y="276">max_steps : int {1..20}</text>
+<text class="a" x="428" y="292">daily_token_budget : bigint</text>
+<text class="a" x="428" y="308">governed_query_enabled</text>
+<text class="a" x="428" y="324">updated_at, updated_by</text>
+<rect x="804" y="96" width="216" height="132" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="804" y="96" width="216" height="38" fill="#EDE7F6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="912" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="912" y="127" text-anchor="middle">agent_budget_day</text>
+<text class="a" x="812" y="148">tenant_id : uuid</text>
+<text class="k" x="1012" y="148" text-anchor="end">{PK, FK}</text>
+<text class="a" x="812" y="164">agent_id : text</text>
+<text class="k" x="1012" y="164" text-anchor="end">{PK}</text>
+<text class="a" x="812" y="180">day : date</text>
+<text class="k" x="1012" y="180" text-anchor="end">{PK}</text>
+<text class="a" x="812" y="196">reserved : bigint</text>
+<text class="a" x="812" y="212">used : bigint</text>
+<rect x="24" y="624" width="264" height="420" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="24" y="624" width="264" height="38" fill="#EDE7F6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="156" y="639" text-anchor="middle">«table, append-only»</text>
+<text class="n" x="156" y="655" text-anchor="middle">audit_event</text>
+<text class="a" x="32" y="676">tenant_id : uuid</text>
+<text class="k" x="280" y="676" text-anchor="end">{PK, FK}</text>
+<text class="a" x="32" y="692">seq : bigint</text>
+<text class="k" x="280" y="692" text-anchor="end">{PK}</text>
+<text class="a" x="32" y="708">id : uuid</text>
+<text class="k" x="280" y="708" text-anchor="end">{U}</text>
+<text class="a" x="32" y="724">occurred_at : timestamptz</text>
+<text class="a" x="32" y="740">site_id : uuid [0..1]</text>
+<text class="a" x="32" y="756">actor_type : text</text>
+<text class="a" x="32" y="772">user_subject, user_role [0..1]</text>
+<text class="a" x="32" y="788">agent_id, agent_version [0..1]</text>
+<text class="a" x="32" y="804">model, prompt_version [0..1]</text>
+<text class="a" x="32" y="820">run_id : uuid [0..1]</text>
+<text class="a" x="32" y="836">action : text</text>
+<text class="a" x="32" y="852">scope, tool : text [0..1]</text>
+<text class="a" x="32" y="868">parameters : jsonb</text>
+<text class="a" x="32" y="884">decision : text {ALLOW|DENY}</text>
+<text class="a" x="32" y="900">deny_reasons : text[]</text>
+<text class="a" x="32" y="916">outcome : text</text>
+<text class="a" x="32" y="932">row_count, latency_ms : int</text>
+<text class="a" x="32" y="948">input/output_tokens : int</text>
+<text class="a" x="32" y="964">cost_estimated : numeric</text>
+<text class="a" x="32" y="980">trace_id : text</text>
+<text class="a" x="32" y="996">hash_version : smallint</text>
+<text class="a" x="32" y="1012">prev_hash : bytea(32)</text>
+<text class="a" x="32" y="1028">hash : bytea(32)</text>
+<rect x="1128" y="96" width="216" height="108" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1128" y="96" width="216" height="38" fill="#EDE7F6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1236" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="1236" y="127" text-anchor="middle">audit_chain_head</text>
+<text class="a" x="1136" y="148">tenant_id : uuid</text>
+<text class="k" x="1336" y="148" text-anchor="end">{PK, FK}</text>
+<text class="a" x="1136" y="164">last_seq : bigint</text>
+<text class="a" x="1136" y="180">last_hash : bytea(32)</text>
+<rect x="1068" y="900" width="228" height="168" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1068" y="900" width="228" height="38" fill="#E3F2FD" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1182" y="915" text-anchor="middle">«table»</text>
+<text class="n" x="1182" y="931" text-anchor="middle">conversation</text>
+<text class="a" x="1076" y="952">id : uuid</text>
+<text class="k" x="1288" y="952" text-anchor="end">{PK}</text>
+<text class="a" x="1076" y="968">tenant_id : uuid</text>
+<text class="k" x="1288" y="968" text-anchor="end">{FK}</text>
+<text class="a" x="1076" y="984">site_id : uuid</text>
+<text class="k" x="1288" y="984" text-anchor="end">{FK}</text>
+<text class="a" x="1076" y="1000">user_subject : text</text>
+<text class="a" x="1076" y="1016">title : text</text>
+<text class="a" x="1076" y="1032">created_at : timestamptz</text>
+<text class="a" x="1076" y="1048">updated_at : timestamptz</text>
+<rect x="1440" y="900" width="288" height="324" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1440" y="900" width="288" height="38" fill="#E3F2FD" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1584" y="915" text-anchor="middle">«table»</text>
+<text class="n" x="1584" y="931" text-anchor="middle">copilot_run</text>
+<text class="a" x="1448" y="952">id : uuid</text>
+<text class="k" x="1720" y="952" text-anchor="end">{PK}</text>
+<text class="a" x="1448" y="968">conversation_id : uuid</text>
+<text class="k" x="1720" y="968" text-anchor="end">{FK}</text>
+<text class="a" x="1448" y="984">tenant_id, site_id, user_subject</text>
+<text class="k" x="1720" y="984" text-anchor="end">{FK}</text>
+<text class="a" x="1448" y="1000">seq : int</text>
+<text class="k" x="1720" y="1000" text-anchor="end">{U}</text>
+<text class="a" x="1448" y="1016">question : text</text>
+<text class="a" x="1448" y="1032">path : text {A|B|C}</text>
+<text class="a" x="1448" y="1048">status : text</text>
+<text class="a" x="1448" y="1064">outcome : text [0..1]</text>
+<text class="a" x="1448" y="1080">answer_text : text [0..1]</text>
+<text class="a" x="1448" y="1096">results, suggestions : jsonb</text>
+<text class="a" x="1448" y="1112">entities : jsonb</text>
+<text class="a" x="1448" y="1128">error_code : text [0..1]</text>
+<text class="a" x="1448" y="1144">trace_id : text</text>
+<text class="a" x="1448" y="1160">agent_id, agent_version</text>
+<text class="a" x="1448" y="1176">prompt_version : text</text>
+<text class="a" x="1448" y="1192">cancel_requested : boolean</text>
+<text class="a" x="1448" y="1208">created_at, finished_at</text>
+<rect x="1068" y="1236" width="228" height="168" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1068" y="1236" width="228" height="38" fill="#E3F2FD" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1182" y="1251" text-anchor="middle">«table»</text>
+<text class="n" x="1182" y="1267" text-anchor="middle">run_feedback</text>
+<text class="a" x="1076" y="1288">run_id : uuid</text>
+<text class="k" x="1288" y="1288" text-anchor="end">{PK, FK}</text>
+<text class="a" x="1076" y="1304">tenant_id, user_subject</text>
+<text class="k" x="1288" y="1304" text-anchor="end">{FK}</text>
+<text class="a" x="1076" y="1320">rating : text</text>
+<text class="a" x="1076" y="1336">comment : text [0..1]</text>
+<text class="a" x="1076" y="1352">question : text [0..1]</text>
+<text class="a" x="1076" y="1368">trace_id : text</text>
+<text class="a" x="1076" y="1384">created_at : timestamptz</text>
+<rect x="1392" y="456" width="228" height="276" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1392" y="456" width="228" height="38" fill="#FFF3E0" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1506" y="471" text-anchor="middle">«table»</text>
+<text class="n" x="1506" y="487" text-anchor="middle">model_usage</text>
+<text class="a" x="1400" y="508">id : uuid</text>
+<text class="k" x="1612" y="508" text-anchor="end">{PK}</text>
+<text class="a" x="1400" y="524">tenant_id : uuid</text>
+<text class="k" x="1612" y="524" text-anchor="end">{FK}</text>
+<text class="a" x="1400" y="540">site_id : uuid [0..1]</text>
+<text class="a" x="1400" y="556">run_id, brief_id [0..1]</text>
+<text class="a" x="1400" y="572">agent_id, agent_version</text>
+<text class="a" x="1400" y="588">purpose : text</text>
+<text class="a" x="1400" y="604">model : text</text>
+<text class="a" x="1400" y="620">region : text</text>
+<text class="a" x="1400" y="636">input/output_tokens : int</text>
+<text class="a" x="1400" y="652">cached_tokens : int</text>
+<text class="a" x="1400" y="668">cost_estimated : numeric</text>
+<text class="a" x="1400" y="684">latency_ms : int</text>
+<text class="a" x="1400" y="700">outcome : text</text>
+<text class="a" x="1400" y="716">occurred_at : timestamptz</text>
+<rect x="456" y="900" width="216" height="180" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="456" y="900" width="216" height="38" fill="#FFF3E0" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="564" y="915" text-anchor="middle">«table»</text>
+<text class="n" x="564" y="931" text-anchor="middle">wording_cache</text>
+<text class="a" x="464" y="952">tenant_id : uuid</text>
+<text class="k" x="664" y="952" text-anchor="end">{PK, FK}</text>
+<text class="a" x="464" y="968">key_hash : text</text>
+<text class="k" x="664" y="968" text-anchor="end">{PK}</text>
+<text class="a" x="464" y="984">site_id : uuid</text>
+<text class="k" x="664" y="984" text-anchor="end">{FK}</text>
+<text class="a" x="464" y="1000">tool : text</text>
+<text class="a" x="464" y="1016">wording : text</text>
+<text class="a" x="464" y="1032">created_at, expires_at</text>
+<text class="a" x="464" y="1048">hits : int</text>
+<text class="a" x="464" y="1064">last_used_at [0..1]</text>
+<rect x="1680" y="360" width="252" height="132" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1680" y="360" width="252" height="38" fill="#FFF3E0" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1806" y="375" text-anchor="middle">«table»</text>
+<text class="n" x="1806" y="391" text-anchor="middle">rate_window</text>
+<text class="a" x="1688" y="412">tenant_id : uuid</text>
+<text class="k" x="1924" y="412" text-anchor="end">{PK}</text>
+<text class="a" x="1688" y="428">user_subject : text</text>
+<text class="k" x="1924" y="428" text-anchor="end">{PK}</text>
+<text class="a" x="1688" y="444">key : text</text>
+<text class="k" x="1924" y="444" text-anchor="end">{PK}</text>
+<text class="a" x="1688" y="460">window_start : timestamptz</text>
+<text class="k" x="1924" y="460" text-anchor="end">{PK}</text>
+<text class="a" x="1688" y="476">hits : int</text>
+<rect x="24" y="1176" width="492" height="228" fill="#FFFDE7" stroke="#9E9D24" stroke-width="1"/>
+<text class="nb" x="36" y="1196">Notation (same as ERD 1)</text>
+<text class="nt" x="36" y="1213">{PK} primary key   {FK} foreign key   {U} unique   [0..1] nullable</text>
+<text class="nt" x="36" y="1230">Line = foreign key; open arrow points to the referenced table</text>
+<text class="nt" x="36" y="1247">Dashed box = table drawn in full in ERD 1</text>
+<text class="nt" x="36" y="1264">RLS: tenant isolation on all tenant tables; conversation, copilot_run,</text>
+<text class="nt" x="36" y="1281">   run_feedback also isolate by user_subject (owner only)</text>
+<text class="nt" x="36" y="1298">web_login / web_session: reachable only via owner SECURITY DEFINER fns</text>
+<text class="nt" x="36" y="1315">audit_event: append-only (UPDATE/DELETE/TRUNCATE blocked), hash chain</text>
+<text class="nt" x="36" y="1332">   prev_hash -&gt; hash, head per tenant in audit_chain_head</text>
+<text class="nt" x="36" y="1349">run_id, agent_id, brief_id in usage/audit rows are logical links</text>
+<text class="nt" x="36" y="1366">   (no FK: written before or without the parent row)</text>
+</svg>

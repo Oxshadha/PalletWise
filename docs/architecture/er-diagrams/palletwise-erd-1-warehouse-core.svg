@@ -1,0 +1,400 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1872" height="1572" viewBox="0 0 1872 1572">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<style>.n{font:bold 13px Helvetica,Arial,sans-serif}.s{font:italic 10.5px Helvetica,Arial,sans-serif;fill:#555}.a{font:11px Menlo,Consolas,monospace;fill:#1a1a1a}.k{font:bold 10px Menlo,Consolas,monospace;fill:#8a1c1c}.m{font:bold 11px Helvetica,Arial,sans-serif;fill:#0d47a1}.r{font:italic 11px Helvetica,Arial,sans-serif;fill:#4a148c}.t{font:bold 22px Helvetica,Arial,sans-serif;fill:#111}.st{font:13px Helvetica,Arial,sans-serif;fill:#444}.nt{font:11.5px Helvetica,Arial,sans-serif;fill:#222}.nb{font:bold 12px Helvetica,Arial,sans-serif;fill:#111}</style>
+<text class="t" x="24" y="38">PalletWise ERD 1 of 3: Warehouse core (schema pw)</text>
+<text class="st" x="24" y="60">Tenant, site and calendar; site layout; catalogue and customers; orders, allocations, movement ledger and stock</text>
+<polyline points="288,156 384,156" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="373,150.5 384,156 373,161.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="294" y="152" text-anchor="start">0..*</text>
+<text class="m" x="378" y="149" text-anchor="end">1</text>
+<polyline points="708,180 588,180" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="599,185.5 588,180 599,174.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="702" y="176" text-anchor="end">0..*</text>
+<text class="m" x="594" y="173" text-anchor="start">1</text>
+<polyline points="984,180 1188,180" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1177,174.5 1188,180 1177,185.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="990" y="176" text-anchor="start">0..*</text>
+<text class="m" x="1182" y="173" text-anchor="end">1</text>
+<polyline points="1560,156 1380,156" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1391,161.5 1380,156 1391,150.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1554" y="152" text-anchor="end">0..*</text>
+<text class="m" x="1386" y="149" text-anchor="start">1</text>
+<polyline points="1560,432 1488,432 1488,204 1380,204" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1391,209.5 1380,204 1391,198.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1554" y="428" text-anchor="end">0..*</text>
+<text class="m" x="1386" y="197" text-anchor="start">1</text>
+<polyline points="1800,720 1836,720 1836,192 1740,192" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1751,197.5 1740,192 1751,186.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1806" y="716" text-anchor="start">0..*</text>
+<text class="m" x="1746" y="185" text-anchor="start">1</text>
+<polyline points="264,444 336,444 336,252 708,252" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="697,246.5 708,252 697,257.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="270" y="440" text-anchor="start">0..*</text>
+<text class="m" x="702" y="245" text-anchor="end">1</text>
+<polyline points="588,408 588,288 708,288" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="697,282.5 708,288 697,293.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="593" y="403" text-anchor="start">0..*</text>
+<text class="m" x="702" y="281" text-anchor="end">1</text>
+<polyline points="264,708 264,588 372,588" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="361,582.5 372,588 361,593.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="269" y="703" text-anchor="start">0..*</text>
+<text class="m" x="366" y="581" text-anchor="end">1</text>
+<polyline points="492,744 492,612" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="486.5,623 492,612 497.5,623" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="497" y="739" text-anchor="start">0..*</text>
+<text class="m" x="500" y="626" text-anchor="start">1</text>
+<polyline points="372,816 288,816" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="299,821.5 288,816 299,810.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="366" y="812" text-anchor="end">0..*</text>
+<text class="m" x="294" y="809" text-anchor="start">0..1</text>
+<polyline points="1176,396 960,396 960,312" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="954.5,323 960,312 965.5,323" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1170" y="392" text-anchor="end">0..*</text>
+<text class="m" x="968" y="326" text-anchor="start">1</text>
+<polyline points="1452,468 1560,468" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1549,462.5 1560,468 1549,473.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1458" y="464" text-anchor="start">0..*</text>
+<text class="m" x="1554" y="461" text-anchor="end">1</text>
+<polyline points="1296,672 1296,552" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1290.5,563 1296,552 1301.5,563" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1301" y="667" text-anchor="start">1..*</text>
+<text class="m" x="1304" y="566" text-anchor="start">1</text>
+<polyline points="1416,792 1560,792" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1549,786.5 1560,792 1549,797.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1422" y="788" text-anchor="start">0..*</text>
+<text class="m" x="1554" y="785" text-anchor="end">1</text>
+<polyline points="1020,612 1200,612 1200,672" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1205.5,661 1200,672 1194.5,661" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1026" y="608" text-anchor="start">0..*</text>
+<text class="m" x="1208" y="667" text-anchor="start">1</text>
+<polyline points="744,612 660,612 660,768 624,768" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="635,773.5 624,768 635,762.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="738" y="608" text-anchor="end">0..*</text>
+<text class="m" x="630" y="761" text-anchor="start">1</text>
+<polyline points="984,972 984,1008 1200,1008" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1189,1002.5 1200,1008 1189,1013.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="989" y="986" text-anchor="start">0..*</text>
+<text class="m" x="1194" y="1001" text-anchor="end">1</text>
+<polyline points="1008,912 1560,912" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1549,906.5 1560,912 1549,917.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1014" y="908" text-anchor="start">0..*</text>
+<text class="m" x="1554" y="905" text-anchor="end">1</text>
+<polyline points="744,864 624,864" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="635,869.5 624,864 635,858.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="738" y="860" text-anchor="end">0..*</text>
+<text class="m" x="630" y="857" text-anchor="start">0..1</text>
+<text class="r" x="684" y="859" text-anchor="middle">from_bin</text>
+<polyline points="744,900 624,900" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="635,905.5 624,900 635,894.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="738" y="896" text-anchor="end">0..*</text>
+<text class="m" x="630" y="893" text-anchor="start">0..1</text>
+<text class="r" x="684" y="895" text-anchor="middle">to_bin</text>
+<polyline points="1008,780 1176,780" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1165,774.5 1176,780 1165,785.5" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="1014" y="776" text-anchor="start">0..*</text>
+<text class="m" x="1170" y="773" text-anchor="end">0..1</text>
+<polyline points="744,1104 600,1104 600,1008" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="594.5,1019 600,1008 605.5,1019" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="738" y="1100" text-anchor="end">0..*</text>
+<text class="m" x="608" y="1022" text-anchor="start">1</text>
+<polyline points="984,1104 1584,1104 1584,948" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1578.5,959 1584,948 1589.5,959" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="990" y="1100" text-anchor="start">0..*</text>
+<text class="m" x="1592" y="962" text-anchor="start">1</text>
+<polyline points="984,1392 1632,1392 1632,948" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="1626.5,959 1632,948 1637.5,959" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="990" y="1388" text-anchor="start">0..*</text>
+<text class="m" x="1640" y="962" text-anchor="start">1</text>
+<polyline points="744,1392 552,1392 552,1008" fill="none" stroke="#263238" stroke-width="1.4" stroke-linejoin="miter"/>
+<polyline points="546.5,1019 552,1008 557.5,1019" fill="none" stroke="#263238" stroke-width="1.4"/>
+<text class="m" x="738" y="1388" text-anchor="end">0..*</text>
+<text class="m" x="560" y="1022" text-anchor="start">1</text>
+<text class="r" x="558" y="1204" text-anchor="start">pick_bin</text>
+<rect x="384" y="96" width="204" height="120" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="384" y="96" width="204" height="38" fill="#E8EAF6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="486" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="486" y="127" text-anchor="middle">calendar_region</text>
+<text class="a" x="392" y="148">region_code : text</text>
+<text class="k" x="580" y="148" text-anchor="end">{PK}</text>
+<text class="a" x="392" y="164">name : text</text>
+<text class="a" x="392" y="180">coverage_start : date</text>
+<text class="a" x="392" y="196">coverage_end : date</text>
+<rect x="24" y="96" width="264" height="228" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="24" y="96" width="264" height="38" fill="#E8EAF6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="156" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="156" y="127" text-anchor="middle">business_calendar</text>
+<text class="a" x="32" y="148">region_code : text</text>
+<text class="k" x="280" y="148" text-anchor="end">{PK, FK}</text>
+<text class="a" x="32" y="164">date : date</text>
+<text class="k" x="280" y="164" text-anchor="end">{PK}</text>
+<text class="a" x="32" y="180">dow : smallint</text>
+<text class="a" x="32" y="196">is_weekend : boolean</text>
+<text class="a" x="32" y="212">iso_year, iso_week : smallint</text>
+<text class="a" x="32" y="228">is_payday : boolean</text>
+<text class="a" x="32" y="244">festival : text [0..1]</text>
+<text class="a" x="32" y="260">festival_ramp : numeric(3,2)</text>
+<text class="a" x="32" y="276">is_holiday : boolean</text>
+<text class="a" x="32" y="292">is_monsoon : boolean</text>
+<text class="a" x="32" y="308">is_operating : boolean</text>
+<rect x="1188" y="96" width="192" height="132" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1188" y="96" width="192" height="38" fill="#E8EAF6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1284" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="1284" y="127" text-anchor="middle">tenant</text>
+<text class="a" x="1196" y="148">id : uuid</text>
+<text class="k" x="1372" y="148" text-anchor="end">{PK}</text>
+<text class="a" x="1196" y="164">code : text</text>
+<text class="k" x="1372" y="164" text-anchor="end">{U}</text>
+<text class="a" x="1196" y="180">name : text</text>
+<text class="a" x="1196" y="196">currency : char(3)</text>
+<text class="a" x="1196" y="212">is_active : boolean</text>
+<rect x="708" y="96" width="276" height="216" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="708" y="96" width="276" height="38" fill="#E8EAF6" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="846" y="111" text-anchor="middle">«table»</text>
+<text class="n" x="846" y="127" text-anchor="middle">site</text>
+<text class="a" x="716" y="148">id : uuid</text>
+<text class="k" x="976" y="148" text-anchor="end">{PK}</text>
+<text class="a" x="716" y="164">tenant_id : uuid</text>
+<text class="k" x="976" y="164" text-anchor="end">{FK}</text>
+<text class="a" x="716" y="180">code : text</text>
+<text class="k" x="976" y="180" text-anchor="end">{U}</text>
+<text class="a" x="716" y="196">name : text</text>
+<text class="a" x="716" y="212">region_code : text</text>
+<text class="k" x="976" y="212" text-anchor="end">{FK}</text>
+<text class="a" x="716" y="228">time_zone : text</text>
+<text class="a" x="716" y="244">width_m, depth_m : numeric</text>
+<text class="a" x="716" y="260">data_status : text</text>
+<text class="a" x="716" y="276">data_status_detail : text [0..1]</text>
+<text class="a" x="716" y="292">is_active : boolean</text>
+<rect x="24" y="420" width="240" height="132" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="24" y="420" width="240" height="38" fill="#E0F2F1" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="144" y="435" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="144" y="451" text-anchor="middle">site_feature</text>
+<text class="a" x="32" y="472">id : uuid</text>
+<text class="k" x="256" y="472" text-anchor="end">{PK}</text>
+<text class="a" x="32" y="488">tenant_id, site_id : uuid</text>
+<text class="k" x="256" y="488" text-anchor="end">{FK}</text>
+<text class="a" x="32" y="504">feature_type : text</text>
+<text class="a" x="32" y="520">label : text</text>
+<text class="a" x="32" y="536">outline : jsonb</text>
+<rect x="372" y="408" width="240" height="204" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="372" y="408" width="240" height="38" fill="#E0F2F1" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="492" y="423" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="492" y="439" text-anchor="middle">zone</text>
+<text class="a" x="380" y="460">id : uuid</text>
+<text class="k" x="604" y="460" text-anchor="end">{PK}</text>
+<text class="a" x="380" y="476">tenant_id, site_id : uuid</text>
+<text class="k" x="604" y="476" text-anchor="end">{FK}</text>
+<text class="a" x="380" y="492">code : text</text>
+<text class="k" x="604" y="492" text-anchor="end">{U}</text>
+<text class="a" x="380" y="508">name : text</text>
+<text class="a" x="380" y="524">zone_type : text</text>
+<text class="a" x="380" y="540">temperature_class : text</text>
+<text class="a" x="380" y="556">outline : jsonb</text>
+<text class="a" x="380" y="572">is_prime : boolean</text>
+<text class="a" x="380" y="588">is_active : boolean</text>
+<rect x="24" y="708" width="264" height="216" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="24" y="708" width="264" height="38" fill="#E0F2F1" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="156" y="723" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="156" y="739" text-anchor="middle">rack</text>
+<text class="a" x="32" y="760">id : uuid</text>
+<text class="k" x="280" y="760" text-anchor="end">{PK}</text>
+<text class="a" x="32" y="776">tenant_id, site_id : uuid</text>
+<text class="k" x="280" y="776" text-anchor="end">{FK}</text>
+<text class="a" x="32" y="792">zone_id : uuid</text>
+<text class="k" x="280" y="792" text-anchor="end">{FK}</text>
+<text class="a" x="32" y="808">code : text</text>
+<text class="k" x="280" y="808" text-anchor="end">{U}</text>
+<text class="a" x="32" y="824">origin_x, origin_y : numeric</text>
+<text class="a" x="32" y="840">rotation_deg : numeric</text>
+<text class="a" x="32" y="856">bay_count, level_count : int</text>
+<text class="a" x="32" y="872">bay_width_m, depth_m : numeric</text>
+<text class="a" x="32" y="888">level_height_m : numeric</text>
+<text class="a" x="32" y="904">is_active : boolean</text>
+<rect x="372" y="744" width="252" height="264" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="372" y="744" width="252" height="38" fill="#E0F2F1" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="498" y="759" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="498" y="775" text-anchor="middle">bin</text>
+<text class="a" x="380" y="796">id : uuid</text>
+<text class="k" x="616" y="796" text-anchor="end">{PK}</text>
+<text class="a" x="380" y="812">tenant_id, site_id : uuid</text>
+<text class="k" x="616" y="812" text-anchor="end">{FK}</text>
+<text class="a" x="380" y="828">zone_id : uuid</text>
+<text class="k" x="616" y="828" text-anchor="end">{FK}</text>
+<text class="a" x="380" y="844">rack_id : uuid [0..1]</text>
+<text class="k" x="616" y="844" text-anchor="end">{FK}</text>
+<text class="a" x="380" y="860">code : text</text>
+<text class="k" x="616" y="860" text-anchor="end">{U}</text>
+<text class="a" x="380" y="876">bay, level : int [0..1]</text>
+<text class="a" x="380" y="892">bin_role : text</text>
+<text class="a" x="380" y="908">x, y, z : numeric(8,2)</text>
+<text class="a" x="380" y="924">width_m, depth_m, height_m</text>
+<text class="a" x="380" y="940">capacity_volume_m3 : numeric</text>
+<text class="a" x="380" y="956">capacity_weight_kg : numeric</text>
+<text class="a" x="380" y="972">single_sku : boolean</text>
+<text class="a" x="380" y="988">is_active : boolean</text>
+<rect x="1560" y="96" width="180" height="120" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1560" y="96" width="180" height="38" fill="#FFF3E0" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1650" y="111" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="1650" y="127" text-anchor="middle">category</text>
+<text class="a" x="1568" y="148">id : uuid</text>
+<text class="k" x="1732" y="148" text-anchor="end">{PK}</text>
+<text class="a" x="1568" y="164">tenant_id : uuid</text>
+<text class="k" x="1732" y="164" text-anchor="end">{FK}</text>
+<text class="a" x="1568" y="180">code : text</text>
+<text class="k" x="1732" y="180" text-anchor="end">{U}</text>
+<text class="a" x="1568" y="196">name : text</text>
+<rect x="1560" y="696" width="240" height="252" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1560" y="696" width="240" height="38" fill="#FFF3E0" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1680" y="711" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="1680" y="727" text-anchor="middle">product</text>
+<text class="a" x="1568" y="748">id : uuid</text>
+<text class="k" x="1792" y="748" text-anchor="end">{PK}</text>
+<text class="a" x="1568" y="764">tenant_id : uuid</text>
+<text class="k" x="1792" y="764" text-anchor="end">{FK}</text>
+<text class="a" x="1568" y="780">category_id : uuid</text>
+<text class="k" x="1792" y="780" text-anchor="end">{FK}</text>
+<text class="a" x="1568" y="796">sku : text</text>
+<text class="k" x="1792" y="796" text-anchor="end">{U}</text>
+<text class="a" x="1568" y="812">name : text</text>
+<text class="a" x="1568" y="828">brand : text</text>
+<text class="a" x="1568" y="844">uom : text {EA|CASE}</text>
+<text class="a" x="1568" y="860">unit_volume_m3 : numeric</text>
+<text class="a" x="1568" y="876">unit_weight_kg : numeric</text>
+<text class="a" x="1568" y="892">unit_value : numeric(14,2)</text>
+<text class="a" x="1568" y="908">temperature_class : text</text>
+<text class="a" x="1568" y="924">is_active : boolean</text>
+<rect x="1560" y="408" width="228" height="204" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1560" y="408" width="228" height="38" fill="#FFF3E0" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1674" y="423" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="1674" y="439" text-anchor="middle">customer</text>
+<text class="a" x="1568" y="460">id : uuid</text>
+<text class="k" x="1780" y="460" text-anchor="end">{PK}</text>
+<text class="a" x="1568" y="476">tenant_id : uuid</text>
+<text class="k" x="1780" y="476" text-anchor="end">{FK}</text>
+<text class="a" x="1568" y="492">code : text</text>
+<text class="k" x="1780" y="492" text-anchor="end">{U}</text>
+<text class="a" x="1568" y="508">brand : text</text>
+<text class="a" x="1568" y="524">district : text</text>
+<text class="a" x="1568" y="540">dock_type : text</text>
+<text class="a" x="1568" y="556">parking_constraint [0..1]</text>
+<text class="a" x="1568" y="572">window_open : time</text>
+<text class="a" x="1568" y="588">window_close : time</text>
+<rect x="1176" y="372" width="276" height="180" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1176" y="372" width="276" height="38" fill="#E3F2FD" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1314" y="387" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="1314" y="403" text-anchor="middle">outbound_order</text>
+<text class="a" x="1184" y="424">id : uuid</text>
+<text class="k" x="1444" y="424" text-anchor="end">{PK}</text>
+<text class="a" x="1184" y="440">tenant_id, site_id : uuid</text>
+<text class="k" x="1444" y="440" text-anchor="end">{FK}</text>
+<text class="a" x="1184" y="456">customer_id : uuid</text>
+<text class="k" x="1444" y="456" text-anchor="end">{FK}</text>
+<text class="a" x="1184" y="472">order_no : text</text>
+<text class="k" x="1444" y="472" text-anchor="end">{U}</text>
+<text class="a" x="1184" y="488">delivery_date : date</text>
+<text class="a" x="1184" y="504">dispatch_deadline : timestamptz</text>
+<text class="a" x="1184" y="520">status : text</text>
+<text class="a" x="1184" y="536">shipped_at : timestamptz [0..1]</text>
+<rect x="1176" y="672" width="240" height="204" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="1176" y="672" width="240" height="38" fill="#E3F2FD" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="1296" y="687" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="1296" y="703" text-anchor="middle">order_line</text>
+<text class="a" x="1184" y="724">id : uuid</text>
+<text class="k" x="1408" y="724" text-anchor="end">{PK}</text>
+<text class="a" x="1184" y="740">tenant_id, site_id : uuid</text>
+<text class="k" x="1408" y="740" text-anchor="end">{FK}</text>
+<text class="a" x="1184" y="756">order_id : uuid</text>
+<text class="k" x="1408" y="756" text-anchor="end">{FK}</text>
+<text class="a" x="1184" y="772">line_no : int</text>
+<text class="k" x="1408" y="772" text-anchor="end">{U}</text>
+<text class="a" x="1184" y="788">product_id : uuid</text>
+<text class="k" x="1408" y="788" text-anchor="end">{FK}</text>
+<text class="a" x="1184" y="804">qty_ordered : int</text>
+<text class="a" x="1184" y="820">qty_allocated : int</text>
+<text class="a" x="1184" y="836">qty_picked : int</text>
+<text class="a" x="1184" y="852">qty_shipped : int</text>
+<rect x="744" y="432" width="276" height="204" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="744" y="432" width="276" height="38" fill="#FCE4EC" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="882" y="447" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="882" y="463" text-anchor="middle">allocation</text>
+<text class="a" x="752" y="484">id : uuid</text>
+<text class="k" x="1012" y="484" text-anchor="end">{PK}</text>
+<text class="a" x="752" y="500">tenant_id, site_id : uuid</text>
+<text class="k" x="1012" y="500" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="516">order_line_id, product_id</text>
+<text class="k" x="1012" y="516" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="532">bin_id : uuid</text>
+<text class="k" x="1012" y="532" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="548">qty, qty_consumed, qty_released</text>
+<text class="a" x="752" y="564">/status : text</text>
+<text class="a" x="752" y="580">created_at : timestamptz</text>
+<text class="a" x="752" y="596">closed_at : timestamptz [0..1]</text>
+<text class="a" x="752" y="612">row_version : int</text>
+<rect x="744" y="744" width="264" height="228" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="744" y="744" width="264" height="38" fill="#FCE4EC" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="876" y="759" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="876" y="775" text-anchor="middle">movement</text>
+<text class="a" x="752" y="796">id : uuid</text>
+<text class="k" x="1000" y="796" text-anchor="end">{PK}</text>
+<text class="a" x="752" y="812">tenant_id, site_id : uuid</text>
+<text class="k" x="1000" y="812" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="828">movement_type : text</text>
+<text class="a" x="752" y="844">product_id : uuid</text>
+<text class="k" x="1000" y="844" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="860">qty : int</text>
+<text class="a" x="752" y="876">from_bin_id : uuid [0..1]</text>
+<text class="k" x="1000" y="876" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="892">to_bin_id : uuid [0..1]</text>
+<text class="k" x="1000" y="892" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="908">order_line_id : uuid [0..1]</text>
+<text class="k" x="1000" y="908" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="924">reason_code : text [0..1]</text>
+<text class="a" x="752" y="940">occurred_at : timestamptz</text>
+<text class="a" x="752" y="956">recorded_at : timestamptz</text>
+<rect x="744" y="1080" width="240" height="180" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="744" y="1080" width="240" height="38" fill="#FCE4EC" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="864" y="1095" text-anchor="middle">«table»</text>
+<text class="n" x="864" y="1111" text-anchor="middle">inventory_balance</text>
+<text class="a" x="752" y="1132">tenant_id, site_id : uuid</text>
+<text class="k" x="976" y="1132" text-anchor="end">{PK}</text>
+<text class="a" x="752" y="1148">bin_id : uuid</text>
+<text class="k" x="976" y="1148" text-anchor="end">{PK, FK}</text>
+<text class="a" x="752" y="1164">product_id : uuid</text>
+<text class="k" x="976" y="1164" text-anchor="end">{PK, FK}</text>
+<text class="a" x="752" y="1180">on_hand : int</text>
+<text class="a" x="752" y="1196">allocated : int</text>
+<text class="a" x="752" y="1212">/available : int</text>
+<text class="a" x="752" y="1228">last_movement_at</text>
+<text class="a" x="752" y="1244">row_version : int</text>
+<rect x="744" y="1368" width="240" height="132" fill="#ffffff" stroke="#263238" stroke-width="1.3"/>
+<rect x="744" y="1368" width="240" height="38" fill="#FCE4EC" stroke="#263238" stroke-width="1.3"/>
+<text class="s" x="864" y="1383" text-anchor="middle">«table, sourced»</text>
+<text class="n" x="864" y="1399" text-anchor="middle">replenishment_policy</text>
+<text class="a" x="752" y="1420">id : uuid</text>
+<text class="k" x="976" y="1420" text-anchor="end">{PK}</text>
+<text class="a" x="752" y="1436">tenant_id, site_id : uuid</text>
+<text class="k" x="976" y="1436" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="1452">product_id : uuid</text>
+<text class="k" x="976" y="1452" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="1468">pick_bin_id : uuid</text>
+<text class="k" x="976" y="1468" text-anchor="end">{FK}</text>
+<text class="a" x="752" y="1484">min_qty, max_qty : int</text>
+<rect x="1200" y="984" width="156" height="72" fill="#ffffff" stroke="#263238" stroke-width="1.3" stroke-dasharray="5,3"/>
+<rect x="1200" y="984" width="156" height="38" fill="#FAFAFA" stroke="#263238" stroke-width="1.3" stroke-dasharray="5,3"/>
+<text class="s" x="1278" y="999" text-anchor="middle">«table»</text>
+<text class="n" x="1278" y="1015" text-anchor="middle">site</text>
+<text class="a" x="1208" y="1036">id : uuid</text>
+<text class="k" x="1348" y="1036" text-anchor="end">{PK}</text>
+<rect x="24" y="1140" width="480" height="214" fill="#FFFDE7" stroke="#9E9D24" stroke-width="1"/>
+<text class="nb" x="36" y="1160">Notation (UML class diagram used as an ERD)</text>
+<text class="nt" x="36" y="1177">«table» = PostgreSQL table in schema pw;  «table, sourced» also has</text>
+<text class="nt" x="36" y="1194">   source_system, external_id {U}, dataset_version, is_synthetic</text>
+<text class="nt" x="36" y="1211">{PK} primary key   {FK} foreign key   {U} unique   [0..1] nullable</text>
+<text class="nt" x="36" y="1228">/name = derived (GENERATED ALWAYS ... STORED) column</text>
+<text class="nt" x="36" y="1245">Line = foreign key; open arrow points to the referenced table</text>
+<text class="nt" x="36" y="1262">Numbers at the line ends = UML multiplicity (1, 0..1, 0..*, 1..*)</text>
+<text class="nt" x="36" y="1279">Every table except calendars: tenant_id + FORCE row-level security;</text>
+<text class="nt" x="36" y="1296">   child FKs are composite (tenant_id, site_id, id) so rows never</text>
+<text class="nt" x="36" y="1313">   point across tenants or sites</text>
+<text class="nt" x="36" y="1330">Dashed box = the same table drawn again so no lines cross</text>
+</svg>
